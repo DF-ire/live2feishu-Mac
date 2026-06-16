@@ -1,0 +1,21 @@
+# 凭证文件——绝对不要提交
+config.py
+
+# 逐字稿和录制文件
+transcripts/
+*.mov
+*.mp4
+*.mp3
+*.asr.mp3
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Claude Code 本地设置
+.claude/settings.local.json
